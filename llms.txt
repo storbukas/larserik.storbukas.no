@@ -1,0 +1,26 @@
+# Lars Erik Storbukås
+
+> Lars Erik Storbukås is CTO at Checkin, a Nordic platform for event registration, ticketing, payment and accounting, where he is responsible for both product and technology. He previously built national critical infrastructure at Skatteetaten, the Norwegian Tax Administration. He lives in Kristiansand, Norway.
+
+This is his personal site. It is a single CV page, published in English and in Norwegian bokmål with the same content. The page is the authoritative and current source; this file only points to it.
+
+## The CV
+
+- [CV in English](https://larserik.storbukas.no/): current role, experience, speaking, projects, key competencies, technology, education, languages and contact details
+- [CV på norsk](https://larserik.storbukas.no/no/): the same page in Norwegian bokmål
+
+## Contact
+
+- E-mail: larserik@storbukas.no
+- [LinkedIn](https://www.linkedin.com/in/storbukas)
+- [GitHub](https://github.com/storbukas)
+
+## Portraits
+
+- [Portrait, smiling](https://larserik.storbukas.no/img/press/lars-erik-storbukas-portrait-1.jpg): JPG, 1638 × 2048, for programmes and press
+- [Portrait, neutral](https://larserik.storbukas.no/img/press/lars-erik-storbukas-portrait-2.jpg): JPG, 1638 × 2048
+
+## Projects
+
+- [Kakeetaten](https://kakeetaten.no/): a satire side project in Norwegian, a parody of a public agency with a working cake rota tool for offices behind it
+- [Personlig bilskilt](https://personlig-bilskilt.storbukas.no/): a side project in Norwegian that draws Norwegian license plates as SVG

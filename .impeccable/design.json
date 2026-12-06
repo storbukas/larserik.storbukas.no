@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T00:30:00+01:00",
+  "title": "Design System: Lars Erik Storbukås",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "primary",
+        "displayName": "Ground (today rosa)",
+        "canonical": "#FE8E9F",
+        "tonalRamp": [
+          "#4A1520",
+          "#7A2536",
+          "#AD3A52",
+          "#DC5C74",
+          "#FE8E9F",
+          "#FFB1BC",
+          "#FFD0D6",
+          "#FFEBEE"
+        ],
+        "cssToken": "--ground"
+      },
+      "ink": {
+        "role": "secondary",
+        "displayName": "Ink (today lilla)",
+        "canonical": "#4C042D",
+        "tonalRamp": [
+          "#2A0118",
+          "#4C042D",
+          "#6E1A49",
+          "#8F3B69",
+          "#AE648B",
+          "#CB93AF",
+          "#E3C2D2",
+          "#F5E6EC"
+        ],
+        "cssToken": "--ink"
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper (today sand)",
+        "canonical": "#FFF1D1",
+        "tonalRamp": [
+          "#3D3115",
+          "#6B5827",
+          "#9A8140",
+          "#C7AC66",
+          "#E8D197",
+          "#FFF1D1",
+          "#FFF6E1",
+          "#FFFBF1"
+        ],
+        "cssToken": "--paper"
+      },
+      "card": {
+        "role": "neutral",
+        "displayName": "Card (today white)",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "#FFFFFF"
+        ],
+        "cssToken": "--card"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The name on the badge and \"404\" on the not-found badge; scales with the badge width in container units."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section titles: Experience, Speaking, Projects, Contact."
+      },
+      "mail": {
+        "displayName": "Mail",
+        "purpose": "The e-mail address in the close, and nothing else."
+      },
+      "statement": {
+        "displayName": "Statement",
+        "purpose": "The positioning line beside the badge, held to 13ch."
+      },
+      "talk-title": {
+        "displayName": "Talk title",
+        "purpose": "The lead talk on the lilla speaking block."
+      },
+      "subhead": {
+        "displayName": "Subhead",
+        "purpose": "Headings of the reference rows and the project name in a project card."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Role and organisation inside a band, and the minor talks."
+      },
+      "group": {
+        "displayName": "Group",
+        "purpose": "Small headings inside a block: technology groups, disclosure groups, schools, languages, the speaker block."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "The step above body: lead paragraphs in experience cards (400); competencies list, contact row and project links (500)."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text and fact lists, with measures capped between 44ch and 68ch."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Navigation, dates in bands, a project's kind line, in-flow section links, technology lists. Sentence case, no tracking."
+      },
+      "small": {
+        "displayName": "Small",
+        "purpose": "Update stamp and print control, footer, narrow-screen language switch, badge controls; the floor for badge contact lines."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Easing for the badge turn and the turn button's hover fill."
+      },
+      {
+        "name": "pendulum",
+        "value": "damped spring in js/site.js: stiffness 28, damping 2.3 (about 0.85 swings a second, at rest in about 3s); pushes capped at 13 deg/s (5 below 800px); pull capped at 7deg (2.5 below 800px)",
+        "purpose": "The badge rig hanging from its lanyard. Pushed on load, on each turn of the card and by scrolling while in view; the straps and clip can be pulled and released. Does not run under prefers-reduced-motion."
+      },
+      {
+        "name": "turn",
+        "value": "transform 0.9s cubic-bezier(0.16, 1, 0.3, 1); rotateY(180deg); perspective 1800px",
+        "purpose": "The badge turning to its QR side and back. Instant under prefers-reduced-motion."
+      },
+      {
+        "name": "fill",
+        "value": "background-color 0.2s, color 0.2s",
+        "purpose": "Turn button hover fill."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tech-two-columns",
+        "value": "1280px"
+      },
+      {
+        "name": "nav-language-only-and-jump-links",
+        "value": "1100px"
+      },
+      {
+        "name": "role-card-single-column",
+        "value": "1000px"
+      },
+      {
+        "name": "single-column",
+        "value": "800px"
+      },
+      {
+        "name": "narrow-lists",
+        "value": "520px"
+      },
+      {
+        "name": "small-phone",
+        "value": "420px"
+      },
+      {
+        "name": "badge-container-compact",
+        "value": "519px (container width of the badge)"
+      },
+      {
+        "name": "touch-targets",
+        "value": "@media (pointer: coarse): 44px minimum height on small links and controls"
+      },
+      {
+        "name": "forced-colors",
+        "value": "@media (forced-colors: active): system colours for straps, markers; 1px outlines on badge, bands, cards, turn button"
+      },
+      {
+        "name": "print",
+        "value": "@media print, @page margin 16mm 15mm, body 10.5pt; disclosures opened on beforeprint and restored on afterprint"
+      }
+    ],
+    "derivedColors": [
+      {
+        "name": "rule",
+        "cssToken": "--rule",
+        "value": "color-mix(in srgb, var(--ink) 24%, transparent)",
+        "purpose": "1px hairlines inside a light surface: competencies list, above the disclosure. On ink the speaker block uses card at 30%, written in place."
+      }
+    ],
+    "paletteLocations": [
+      "css/site.css :root: --ground, --ink, --paper, --card",
+      "index.html, no/index.html and 404.html: meta theme-color (ground)",
+      "img/favicon.svg: ground, ink and card as hex",
+      "img/favicon.png: raster render of favicon.svg, re-export after a change",
+      "img/contact-qr.svg: ink modules on a card-coloured background",
+      "DESIGN.md frontmatter colors and .impeccable/design.json fallbacks and tonal ramps"
+    ]
+  },
+  "components": [
+    {
+      "name": "The Badge",
+      "kind": "custom",
+      "refersTo": "badge",
+      "description": "The signature object: a card with a punched slot, the name at badge scale, a full-width ink band, and the contact details listed beside the portrait above a centred \"Contact card\" control.",
+      "html": "<div class=\"ds-badge-ground\"><div class=\"ds-badge\"><span class=\"ds-badge-slot\"></span><p class=\"ds-badge-name\">Lars Erik<br>Storbukås</p><p class=\"ds-badge-band\">CTO · Checkin</p><div class=\"ds-badge-id\"><div class=\"ds-badge-photo\" role=\"img\" aria-label=\"Portrait\"></div><p class=\"ds-badge-meta\">Kristiansand, Norway<br><a href=\"#\">larserik@storbukas.no</a><br>LinkedIn<br>GitHub</p></div></div></div>",
+      "css": ".ds-badge-ground { background: var(--ground, #FE8E9F); padding: 32px; font-family: var(--font, 'Schibsted Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif); } .ds-badge { container-type: inline-size; position: relative; width: 320px; max-width: 100%; border-radius: 12px; background: var(--card, #FFFFFF); color: var(--ink, #4C042D); padding: 46px 26px 26px; } .ds-badge-slot { position: absolute; left: 50%; top: 16px; width: 54px; height: 10px; margin-left: -27px; border-radius: 5px; background: var(--ground, #FE8E9F); } .ds-badge-name { margin: 0; font-size: 52px; font-weight: 800; line-height: 0.92; letter-spacing: -0.04em; } .ds-badge-band { margin: 18px -26px 0; padding: 10px 26px; background: var(--ink, #4C042D); color: var(--card, #FFFFFF); font-size: 18px; font-weight: 700; line-height: 1.2; letter-spacing: -0.01em; } .ds-badge-id { display: grid; grid-template-columns: 30% minmax(0, 1fr); gap: 16px; margin-top: 18px; } .ds-badge-photo { aspect-ratio: 1; border-radius: 12px; background: var(--paper, #FFF1D1); } .ds-badge-meta { margin: 0; font-size: 15px; line-height: 1.7; } .ds-badge-meta a { color: inherit; font-weight: 600; text-decoration-thickness: 0.09em; text-underline-offset: 0.2em; } .ds-badge-meta a:hover { text-decoration-thickness: 0.18em; } .ds-badge-meta a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: 4px; }"
+    },
+    {
+      "name": "Experience card, current role",
+      "kind": "card",
+      "refersTo": "band-current",
+      "description": "White card with a full-width ink band: the role held now. One per list.",
+      "html": "<article class=\"ds-role ds-role-now\"><header class=\"ds-role-band\"><h3>Chief Technology Officer (CTO) · <a href=\"#\">Checkin</a></h3><p>May 2024 – present · Kristiansand</p></header><div class=\"ds-role-body\"><p>Checkin is a Nordic platform for event registration, ticketing, payment and accounting. <strong>More than 2,000 business customers</strong> use it.</p></div></article>",
+      "css": ".ds-role { overflow: hidden; border-radius: 16px; background: var(--card, #FFFFFF); color: var(--ink, #4C042D); font-family: var(--font, 'Schibsted Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif); } .ds-role-band { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.2em 1.5em; padding: 18px 32px; background: var(--ground, #FE8E9F); } .ds-role-now .ds-role-band { background: var(--ink, #4C042D); color: var(--card, #FFFFFF); } .ds-role-band h3 { margin: 0; font-size: 1.5rem; font-weight: 700; line-height: 1.15; letter-spacing: -0.015em; } .ds-role-band p { margin: 0; font-size: 1rem; font-weight: 500; white-space: nowrap; } .ds-role-body { padding: 32px; } .ds-role-body p { margin: 0; max-width: 68ch; font-size: 1.25rem; line-height: 1.5; } .ds-role-band a { color: inherit; text-decoration-thickness: 0.06em; text-underline-offset: 0.2em; } .ds-role-band a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: 4px; } .ds-role-body strong { font-weight: 700; }"
+    },
+    {
+      "name": "Experience card, past role",
+      "kind": "card",
+      "refersTo": "band-past",
+      "description": "The same card with a ground band and ink text: a past role, with facts that open on a bold lead-in.",
+      "html": "<article class=\"ds-role-past\"><header class=\"ds-role-past-band\"><h3>Senior Software Engineer · Skatteetaten</h3><p>Feb 2019 – May 2024</p></header><div class=\"ds-role-past-body\"><ul class=\"ds-facts\"><li><strong>SAFIR.</strong> Modernized the national tax administration system, a 616 MNOK project.</li><li><strong>COVID‑19 crisis programs.</strong> One of eight people who delivered the Business Compensation Scheme in three weeks.</li></ul></div></article>",
+      "css": ".ds-role-past { overflow: hidden; border-radius: 16px; background: var(--card, #FFFFFF); color: var(--ink, #4C042D); font-family: var(--font, 'Schibsted Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif); } .ds-role-past-band { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.2em 1.5em; padding: 18px 32px; background: var(--ground, #FE8E9F); } .ds-role-past-band h3 { margin: 0; font-size: 1.5rem; font-weight: 700; line-height: 1.15; letter-spacing: -0.015em; } .ds-role-past-band p { margin: 0; font-size: 1rem; font-weight: 500; white-space: nowrap; } .ds-role-past-body { padding: 32px; } .ds-facts { display: grid; gap: 0.75em; margin: 0; padding: 0; list-style: none; font-size: 1.125rem; } .ds-facts li { position: relative; padding-left: 1.3em; line-height: 1.5; } .ds-facts li::before { content: ''; position: absolute; left: 0; top: 0.6em; width: 0.42em; height: 0.42em; border-radius: 4px; background: var(--ink, #4C042D); } .ds-facts strong { font-weight: 700; }"
+    },
+    {
+      "name": "Disclosure",
+      "kind": "custom",
+      "refersTo": "disclosure-summary",
+      "description": "Inside a role card: a hairline, a full-width summary row whose plus becomes a minus when open, grouped fact lists holding the rest of the CV, and a \"Show less\" control at the end. Opened automatically for print.",
+      "html": "<div class=\"ds-more-card\"><details class=\"ds-more\"><summary><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" aria-hidden=\"true\"><path class=\"ds-more-v\" d=\"M12 5v14\"/><path d=\"M5 12h14\"/></svg>More about the role</summary><div class=\"ds-more-grid\"><div><h4>Strategy and direction</h4><ul><li>Present the roadmap and strategic direction to the board.</li></ul></div><div><h4>Organization and team</h4><ul><li>Introduced quarterly roadmaps with predictable delivery.</li></ul></div></div><p class=\"ds-more-end\"><button class=\"ds-more-close\" type=\"button\" onclick=\"this.closest('details').open=false\">Show less</button></p></details></div>",
+      "css": ".ds-more-card { border-radius: 16px; background: var(--card, #FFFFFF); color: var(--ink, #4C042D); padding: 32px; font: 400 1.125rem/1.55 var(--font, 'Schibsted Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif); } .ds-more { border-top: 1px solid var(--rule, rgb(76 4 45 / 0.24)); } .ds-more summary { display: flex; align-items: center; gap: 0.5em; width: 100%; padding: 0.9em 0 0; font-weight: 600; cursor: pointer; list-style: none; } .ds-more summary::-webkit-details-marker { display: none; } .ds-more summary:hover { text-decoration: underline; text-decoration-thickness: 0.09em; text-underline-offset: 0.2em; } .ds-more summary:focus-visible, .ds-more-close:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: 4px; } .ds-more summary svg { flex: none; width: 1.1em; height: 1.1em; } .ds-more[open] summary .ds-more-v { display: none; } .ds-more-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 28px 40px; padding-top: 1.25em; } .ds-more h4 { margin: 0 0 0.6em; font-size: 1.5rem; font-weight: 700; line-height: 1.2; letter-spacing: -0.015em; } .ds-more ul { display: grid; gap: 0.75em; margin: 0; padding: 0; list-style: none; } .ds-more li { position: relative; padding-left: 1.3em; line-height: 1.5; } .ds-more li::before { content: ''; position: absolute; left: 0; top: 0.6em; width: 0.42em; height: 0.42em; border-radius: 4px; background: var(--ink, #4C042D); } .ds-more-end { margin: 1.25em 0 0; } .ds-more-close { padding: 4px 0; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; text-decoration-thickness: 0.09em; text-underline-offset: 0.2em; cursor: pointer; } .ds-more-close:hover { text-decoration-thickness: 0.18em; }"
+    },
+    {
+      "name": "Project card",
+      "kind": "card",
+      "refersTo": "project-card",
+      "description": "One card per project, stacked inside: a ground-coloured mat with a real screenshot and optional inset, then the name, kind line, paragraph and links. Cards sit side by side in an auto-fit grid. The placeholders here stand where the screenshots go.",
+      "html": "<div class=\"ds-projects\"><article class=\"ds-project\"><div class=\"ds-project-shots\"><div class=\"ds-project-shot\" role=\"img\" aria-label=\"Screenshot of the project\"></div><div class=\"ds-project-shot ds-project-inset\" role=\"img\" aria-label=\"Second screenshot\"></div></div><div class=\"ds-project-body\"><h3>Kakeetaten</h3><p class=\"ds-project-kind\">Side project · satire, in Norwegian</p><p>A parody of a public agency, with a working tool behind it.</p><ul><li><a href=\"#\">kakeetaten.no</a></li><li><a href=\"#\">kakestatus.no</a></li></ul></div></article><article class=\"ds-project\"><div class=\"ds-project-shots\"><div class=\"ds-project-shot\" role=\"img\" aria-label=\"Screenshot of the project\"></div></div><div class=\"ds-project-body\"><h3>Personlig bilskilt</h3><p class=\"ds-project-kind\">Side project · license plate generator, in Norwegian</p><p>Two or three sentences about the project.</p><ul><li><a href=\"#\">example.no</a></li></ul></div></article></div>",
+      "css": ".ds-projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 20px; font: 400 1.125rem/1.55 var(--font, 'Schibsted Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif); } .ds-project { display: flex; flex-direction: column; overflow: hidden; border-radius: 16px; background: var(--card, #FFFFFF); color: var(--ink, #4C042D); } .ds-project-shots { position: relative; padding: 24px; background: var(--ground, #FE8E9F); } .ds-project-shot { aspect-ratio: 8 / 5; border-radius: 12px; background: var(--card, #FFFFFF); } .ds-project-inset { position: absolute; right: 14px; bottom: 14px; width: 54%; aspect-ratio: 728 / 192; border: 4px solid var(--card, #FFFFFF); background: var(--paper, #FFF1D1); } .ds-project-body { padding: 32px; } .ds-project-body h3 { margin: 0; font-size: clamp(1.625rem, 3vw, 2.5rem); font-weight: 800; line-height: 1.05; letter-spacing: -0.03em; } .ds-project-kind { margin: 0.5rem 0 0; font-size: 1rem; font-weight: 500; } .ds-project-body p:not(.ds-project-kind) { margin: 1.1rem 0 0; max-width: 52ch; line-height: 1.5; } .ds-project-body ul { display: flex; flex-wrap: wrap; gap: 6px 28px; margin: 1.25rem 0 0; padding: 0; list-style: none; font-size: 1.25rem; font-weight: 500; } .ds-project-body a { color: inherit; overflow-wrap: anywhere; text-decoration-thickness: 0.09em; text-underline-offset: 0.2em; } .ds-project-body a:hover { text-decoration-thickness: 0.18em; } .ds-project-body a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: 4px; }"
+    },
+    {
+      "name": "Turn button",
+      "kind": "button",
+      "refersTo": "button-turn",
+      "description": "Outlined in ink on the card, fills ink on hover. Turns the badge over; labelled by what it leads to.",
+      "html": "<button class=\"ds-turn\" type=\"button\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12a8 8 0 0 1 13.7-5.6L20 8.6\"/><path d=\"M20 3.6v5h-5\"/><path d=\"M20 12a8 8 0 0 1-13.7 5.6L4 15.4\"/><path d=\"M4 20.4v-5h5\"/></svg>Contact card</button>",
+      "css": ".ds-turn { display: inline-flex; align-items: center; gap: 0.55em; padding: 0.7em 1em; border: 2px solid var(--ink, #4C042D); border-radius: 12px; background: transparent; color: var(--ink, #4C042D); font: 600 0.9375rem/1 var(--font, 'Schibsted Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif); white-space: nowrap; cursor: pointer; transition: background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1), color 0.2s cubic-bezier(0.16, 1, 0.3, 1); } .ds-turn:hover { background: var(--ink, #4C042D); color: var(--card, #FFFFFF); } .ds-turn:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; } .ds-turn svg { width: 1.15em; height: 1.15em; flex: none; } @media (prefers-reduced-motion: reduce) { .ds-turn { transition: none; } }"
+    },
+    {
+      "name": "Save control",
+      "kind": "button",
+      "refersTo": "button-save",
+      "description": "The one filled button: ink with card-coloured text. Only on the back of the badge at narrow widths, where saving the contact card leads.",
+      "html": "<a class=\"ds-save\" href=\"#\">Save contact card</a>",
+      "css": ".ds-save { display: inline-flex; align-items: center; min-height: 44px; padding: 0 1.1em; border-radius: 12px; background: var(--ink, #4C042D); color: var(--card, #FFFFFF); font: 600 0.9375rem/1 var(--font, 'Schibsted Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif); text-decoration: none; } .ds-save:hover { text-decoration: underline; text-decoration-thickness: 0.09em; text-underline-offset: 0.2em; } .ds-save:focus-visible { outline: 3px solid var(--ink, #4C042D); outline-offset: 3px; }"
+    },
+    {
+      "name": "Navigation and language switch",
+      "kind": "nav",
+      "description": "Plain text links on the ground colour with no bar; the current language is bold and underlined.",
+      "html": "<nav class=\"ds-nav\"><ul><li><a href=\"#\">Experience</a></li><li><a href=\"#\">Speaking</a></li><li><a href=\"#\">Projects</a></li><li><a href=\"#\">Contact</a></li><li class=\"ds-nav-lang\"><a href=\"#\" aria-current=\"true\">English</a></li><li><a href=\"#\">Norsk</a></li></ul></nav>",
+      "css": ".ds-nav { background: var(--ground, #FE8E9F); color: var(--ink, #4C042D); padding: 20px 24px; font-family: var(--font, 'Schibsted Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif); } .ds-nav ul { display: flex; flex-wrap: wrap; align-items: center; gap: 24px; margin: 0; padding: 0; list-style: none; font-size: 1rem; font-weight: 500; } .ds-nav a { display: block; padding: 6px 0; color: inherit; text-decoration: none; text-underline-offset: 0.2em; } .ds-nav a:hover { text-decoration: underline; text-decoration-thickness: 0.12em; } .ds-nav a[aria-current] { font-weight: 700; text-decoration: underline; text-decoration-thickness: 0.12em; } .ds-nav a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: 4px; } .ds-nav-lang { margin-left: 16px; }"
+    },
+    {
+      "name": "Reference row",
+      "kind": "custom",
+      "description": "Unboxed row on paper: a Subhead at the left, content at the right, a 2px ink divider above.",
+      "html": "<div class=\"ds-ref\"><h2>Education</h2><div><h3>Master of Science, Informatics</h3><p class=\"ds-ref-years\">University of Oslo, 2015–2018</p><p>Specialization in programming and networks.</p></div></div>",
+      "css": ".ds-ref { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 20px 40px; padding: 36px 24px; border-top: 2px solid var(--ink, #4C042D); background: var(--paper, #FFF1D1); color: var(--ink, #4C042D); font: 400 1.125rem/1.55 var(--font, 'Schibsted Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif); } .ds-ref h2 { margin: 0; font-size: clamp(1.625rem, 3vw, 2.5rem); font-weight: 800; line-height: 1.05; letter-spacing: -0.03em; } .ds-ref h3 { margin: 0; font-size: 1.5rem; font-weight: 700; line-height: 1.2; letter-spacing: -0.015em; } .ds-ref p { margin: 0.3rem 0 0; max-width: 60ch; } .ds-ref-years { font-weight: 500; }"
+    },
+    {
+      "name": "Text link and closing e-mail",
+      "kind": "custom",
+      "description": "Links keep the text colour; hover thickens the underline. The closing e-mail is a link in the Mail size.",
+      "html": "<div class=\"ds-close\"><a class=\"ds-mail\" href=\"#\">larserik@storbukas.no</a><p><a href=\"#\">LinkedIn</a> <a href=\"#\">GitHub</a></p></div>",
+      "css": ".ds-close { background: var(--ground, #FE8E9F); color: var(--ink, #4C042D); padding: 32px 24px; font-family: var(--font, 'Schibsted Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif); } .ds-close a { color: inherit; text-decoration-thickness: 0.09em; text-underline-offset: 0.2em; } .ds-close a:hover { text-decoration-thickness: 0.18em; } .ds-close a:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: 4px; } .ds-close p { display: flex; gap: 32px; margin: 28px 0 0; font-size: 1.25rem; font-weight: 500; } .ds-close .ds-mail { display: inline-block; font-size: clamp(1.5rem, 6.6vw, 4.75rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.04em; text-decoration-thickness: 0.07em; text-underline-offset: 0.14em; } .ds-close .ds-mail:hover { text-decoration-thickness: 0.12em; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Name Badge",
+    "overview": "The page is the conference badge you would read on his lanyard. A white card hangs from a lilla strap on a rosa ground and carries the name at badge scale, a full-width band with the current role, the portrait and the contact links. Everything below is the record behind the badge, laid out for checking: experience cards that repeat the badge's anatomy and keep the long form behind a disclosure, a dark speaking section, project cards with real screenshots, and plain reference rows for competencies, technology, education and languages.\n\nThe system is small on purpose. Four flat colours, one typeface, two radii and one moving object. Hierarchy comes from the size and weight of the lettering and from which of the four colours a surface is filled with, never from shadows, gradients, tints or decoration. It refuses the sidebar-photo résumé template and the dark developer portfolio.\n\nThe colours are the four brand colours of his current employer, Checkin, used at his request on the condition that they are easy to replace. The stylesheet therefore names them by role (ground, ink, paper, card), and this document uses the role names for rules and the colour names (rosa, lilla, sand, white) for today's values. Checkin's licensed typefaces are deliberately not used on this personal domain; the face is self-hosted Schibsted Grotesk. If the employer changes, the palette is replaced by the checklist under Colors and the rest of the system stands.",
+    "keyCharacteristics": [
+      "Four colours, flat fills, full-bleed sections that change ground colour.",
+      "White rounded cards that carry a full-width colour band.",
+      "Heavy, tightly tracked grotesque lettering; no second typeface.",
+      "One moving object: the badge hangs as a pendulum. It swings on load, when turned over, when the page scrolls past it and when its lanyard is pulled.",
+      "Highlights on screen, the full CV in print, in either language."
+    ],
+    "rules": [
+      {
+        "name": "The Four Colours Rule",
+        "body": "Ground, ink, paper and card (today rosa, lilla, sand and white) are the whole palette. No other hue, no grey, no gradient. Secondary information is set apart by size and weight, not by a lighter colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The Never Rosa Text Rule",
+        "body": "The ground colour is a surface, never lettering. Legal text pairings are ink on ground, ink on paper, ink on card, and card on ink. Card-coloured text on ground fails contrast with today's values and is not used.",
+        "section": "colors"
+      },
+      {
+        "name": "The Band Rule",
+        "body": "An ink band means \"now\": the role on the badge and the current role in Experience. Ground bands are past roles. One ink band per list.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Face Rule",
+        "body": "Schibsted Grotesk carries everything. Checkin's licensed brand faces do not appear on this domain.",
+        "section": "typography"
+      },
+      {
+        "name": "The Weight Not Tint Rule",
+        "body": "Rank is set with size and the 400 / 500 / 600 / 700 / 800 steps. Headings are balanced (`text-wrap: balance`), paragraphs and list items are set pretty.",
+        "section": "typography"
+      },
+      {
+        "name": "The Whole Name Rule",
+        "body": "The surname is never broken or styled so that it reads as \"stor buk\". The only line break in the name sits between first names and surname.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Fill Rule",
+        "body": "Every surface is one solid colour from the palette. Nothing lifts, glows or fades; a hover changes fill or underline thickness, never elevation.",
+        "section": "elevation"
+      },
+      {
+        "name": "The No Side Stripe Rule",
+        "body": "A box never carries a border on one side only. Boxes are borderless or outlined all round; a single line is always a full-width divider between rows, never an accent on a card.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do fill every surface with exactly one of ground, ink, paper or card, and keep text to ink on ground, paper and card, and card on ink.",
+      "Do take every colour from the four tokens at the top of `css/site.css`; when the palette changes, follow the checklist under Colors.",
+      "Do build any new card from the badge anatomy: card colour, 16px corners, no border, with a full-width band along the top for a role or a ground-coloured mat for a project.",
+      "Do keep the ink band for what is current and use ground bands for what is past.",
+      "Do add a project by copying the project card whole: name, kind line, two or three sentences, one or two links, one real screenshot, optional inset. The grid places it.",
+      "Do keep highlights in the role card and put the rest of the CV in its disclosure, so the screen stays short and print stays complete.",
+      "Do set rank with size and weight in Schibsted Grotesk, with headings tight (-0.015em to -0.04em) and body text at 1.125rem / 1.55.",
+      "Do round controls and images at 12px and cards at 16px, and let the badge keep corners proportional to its width.",
+      "Do make every change in both `index.html` and `no/index.html`; the two files share one stylesheet and identical class structure and must stay in step.",
+      "Do check the print view after any layout change, in both languages, and keep the bands printing in colour.",
+      "Do put any new motion behind `prefers-reduced-motion` and keep the page complete without JavaScript.",
+      "Do give small links and controls a 44px target on touch screens, and label a control by what it leads to."
+    ],
+    "donts": [
+      "Don't set text in the ground colour, or card-coloured text on ground.",
+      "Don't introduce a fifth colour, a grey, a gradient, a shadow or a blur, or write a hex value anywhere but the palette tokens.",
+      "Don't put a border on one side of a box, or outline a card.",
+      "Don't move anything on its own except the badge: no scroll reveals, no hover lifts, no entrance effects on the record. A control may answer hover with a 0.2s change of fill, nothing more.",
+      "Don't stand in a mock-up, illustration or stock image for a project's screenshot.",
+      "Don't put behind a disclosure anything a visitor needs in order to confirm who he is and what he does now.",
+      "Don't use Checkin's licensed typefaces, or add a second typeface.",
+      "Don't break or style the surname so that it reads as \"stor buk\".",
+      "Don't let one language file carry content or structure the other lacks."
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="7 7 222 48" width="222" height="48">
+  <desc
+     id="desc1">Created by Lars Erik Storbukås</desc>
+  <g
+     fill="none"
+     stroke="black"
+     stroke-width="1"
+     fill-rule="evenodd"
+     stroke-linecap="square"
+     stroke-linejoin="bevel"
+     id="g10">
+    <g
+       fill="#000000"
+       fill-opacity="1"
+       stroke="none"
+       transform="matrix(1,0,0,1,0,0)"
+       id="g1">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M12,8 L224,8 C226.209,8 228,9.79086 228,12 L228,50 C228,52.2091 226.209,54 224,54 L12,54 C9.79086,54 8,52.2091 8,50 L8,12 C8,9.79086 9.79086,8 12,8 "
+         id="path1" />
+    </g>
+    <g
+       fill="#003399"
+       fill-opacity="1"
+       stroke="none"
+       transform="matrix(1,0,0,1,0,0)"
+       id="g2">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M15,10 L29,10 L29,52 L15,52 C12.2386,52 10,49.7614 10,47 L10,15 C10,12.2386 12.2386,10 15,10 "
+         id="path2" />
+    </g>
+    <g
+       fill="#ffffff"
+       fill-opacity="1"
+       stroke="none"
+       transform="matrix(0.0872069,0,0,0.0909609,9.28749,10.0998)"
+       id="g3">
+      <path
+         vector-effect="none"
+         fill-rule="nonzero"
+         d="M176.49,395.13 L145.442,395.13 L92.408,309.369 L92.408,395.13 L62.87,395.13 L62.87,270.18 L101.387,270.18 L146.953,341.759 L146.953,270.18 L176.491,270.18 L176.49,395.13"
+         id="path3" />
+    </g>
+    <g
+       fill="#ef2b2d"
+       fill-opacity="1"
+       stroke="none"
+       transform="matrix(0.0890639,0,0,0.0890639,10,10.0998)"
+       id="g4">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M23.645,62.481 L189.565,62.481 L189.565,183.151 L23.645,183.151 L23.645,62.481"
+         id="path4" />
+    </g>
+    <g
+       fill="#ffffff"
+       fill-opacity="1"
+       stroke="none"
+       transform="matrix(0.0890639,0,0,0.0890639,10,10.0998)"
+       id="g5">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M68.895,62.481 L99.062,62.481 L99.062,183.151 L68.895,183.151 L68.895,62.481"
+         id="path5" />
+    </g>
+    <g
+       fill="#ffffff"
+       fill-opacity="1"
+       stroke="none"
+       transform="matrix(0.0890639,0,0,0.0890639,10,10.0998)"
+       id="g6">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M23.645,107.73 L189.565,107.73 L189.565,137.897 L23.645,137.897 L23.645,107.73"
+         id="path6" />
+    </g>
+    <g
+       fill="#002868"
+       fill-opacity="1"
+       stroke="none"
+       transform="matrix(0.0890639,0,0,0.0890639,10,10.0998)"
+       id="g7">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M76.437,62.481 L91.52,62.481 L91.52,183.151 L76.437,183.151 L76.437,62.481"
+         id="path7" />
+    </g>
+    <g
+       fill="#002868"
+       fill-opacity="1"
+       stroke="none"
+       transform="matrix(0.0890639,0,0,0.0890639,10,10.0998)"
+       id="g8">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M23.645,115.27 L189.565,115.27 L189.565,130.353 L23.645,130.353 L23.645,115.27"
+         id="path8" />
+    </g>
+    <g
+       fill="#FFFFFF"
+       fill-opacity="1"
+       stroke="none"
+       transform="matrix(1,0,0,1,0,0)"
+       id="g9">
+      <path
+         vector-effect="none"
+         fill-rule="evenodd"
+         d="M29,10 L221,10 C223.761,10 226,12.2386 226,15 L226,47 C226,49.7614 223.761,52 221,52 L29,52 L29,10"
+         id="path9" />
+    </g>
+    <path
+       d="m 102.63379,43.296875 q -4.728517,1.353516 -8.244142,1.353516 -6.205078,0 -9.527343,-3.533204 -3.304688,-3.533203 -3.304688,-10.125 0,-6.46875 3.357422,-10.054687 3.357422,-3.603516 9.421875,-3.603516 3.972656,0 8.261716,1.177735 v 3.410156 q -5.378903,-1.828125 -8.244138,-1.828125 -4.21875,0 -6.55664,2.865234 -2.320313,2.865235 -2.320313,8.06836 0,5.15039 2.496094,8.015625 2.496094,2.847656 6.996094,2.847656 1.845703,0 3.990234,-0.650391 v -8.472656 h 3.673829 z M 111.10254,44 V 17.984375 h 14.53711 v 2.759766 h -10.8457 v 8.349609 h 9.08789 v 2.724609 h -9.08789 v 9.421875 h 11.60156 V 44 Z m 21.51172,0 V 17.984375 h 14.53711 v 2.759766 h -10.84571 v 8.349609 h 9.08789 v 2.724609 h -9.08789 v 9.421875 h 11.60157 V 44 Z m 21.51172,0 V 17.984375 h 3.46289 V 30.78125 l 10.52929,-12.796875 h 3.70899 L 161.63184,30.394531 173.6377,44 h -4.67579 L 157.58887,30.816406 V 44 Z"
+       id="kjennemerkeText"
+       style="font-size:36px;font-family:'LFT Etica', 'Lucida Sans Unicode', 'Lucida Grande', sans-serif;letter-spacing:2;text-anchor:middle;fill:#000000"
+       aria-label="GEEK" />
+  </g>
+</svg>
