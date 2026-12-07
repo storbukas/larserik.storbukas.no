@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-06T19:58:39.268Z",
+        "reason": "Claude measured: computed padding at 390px is 40-64px on section.sheet/.stage and 28px under the 2px rule on .ref; the detector does not resolve the clamp() values in css/site.css. Not user confirmed."
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "no/index.html"
+        ],
+        "createdAt": "2026-12-06T19:58:39.279Z",
+        "reason": "Claude measured: computed padding at 390px is 40-64px on section.sheet/.stage and 28px under the 2px rule on .ref; the detector does not resolve the clamp() values in css/site.css. Not user confirmed."
+      }
+    ]
+  }
+}

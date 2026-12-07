@@ -1,0 +1,7 @@
+# GitHub Pages builds this repository with Jekyll.
+# Working documents stay in the repository but are not published on the site.
+exclude:
+  - PRODUCT.md
+  - DESIGN.md
+  - README.md
+  - logo
