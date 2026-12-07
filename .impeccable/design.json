@@ -121,7 +121,7 @@
       },
       {
         "name": "pendulum",
-        "value": "damped spring in js/site.js: stiffness 28, damping 2.3 (about 0.85 swings a second, at rest in about 3s); pushes capped at 13 deg/s (5 below 800px); pull capped at 7deg (2.5 below 800px)",
+        "value": "damped spring in js/site.js: stiffness 28, damping 2.3 (about 0.85 swings a second, at rest in about 3s); its own swing is kept within the gap measured between the card and the screen edge or the text beside it, at most 2.45deg; pull capped at 7deg (2.5 below 800px); on devices with a motion sensor it leans with tilt (half the room, full lean at about 9deg of tilt) and swings when shaken",
         "purpose": "The badge rig hanging from its lanyard. Pushed on load, on each turn of the card and by scrolling while in view; the straps and clip can be pulled and released. Does not run under prefers-reduced-motion."
       },
       {
@@ -280,7 +280,7 @@
       "Four colours, flat fills, full-bleed sections that change ground colour.",
       "White rounded cards that carry a full-width colour band.",
       "Heavy, tightly tracked grotesque lettering; no second typeface.",
-      "One moving object: the badge hangs as a pendulum. It swings on load, when turned over, when the page scrolls past it and when its lanyard is pulled.",
+      "One moving object: the badge hangs as a pendulum. It swings on load, when turned over, when the page scrolls past it and when its lanyard is pulled. On a phone or tablet it also leans when the device is tilted and swings when it is shaken.",
       "Highlights on screen, the full CV in print, in either language."
     ],
     "rules": [
