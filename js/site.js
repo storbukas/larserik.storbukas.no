@@ -293,9 +293,13 @@
     });
   });
 
-  // The language links keep the reader in the same section.
+  // The language links keep the reader in the same section, and the choice is
+  // remembered so the front page does not send them back.
   each('a[data-lang]', function (link) {
     link.addEventListener('click', function () {
+      try {
+        window.localStorage.setItem('lang', link.getAttribute('hreflang'));
+      } catch (e) {}
       if (location.hash && location.hash !== '#top') {
         link.href = link.getAttribute('href').split('#')[0] + location.hash;
       }

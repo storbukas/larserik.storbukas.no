@@ -2,6 +2,20 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
+  <script>
+    // A reader whose browser is set to Norwegian gets the Norwegian page when
+    // arriving here from outside, unless they have chosen a language before.
+    (function () {
+      try {
+        var chosen = null;
+        try { chosen = window.localStorage.getItem('lang'); } catch (e) {}
+        var first = (navigator.languages && navigator.languages[0]) || navigator.language || '';
+        var norwegian = chosen ? chosen === 'nb' : /^(nb|nn|no)(-|$)/i.test(first);
+        var inside = document.referrer.indexOf(location.origin + '/') === 0;
+        if (norwegian && !inside) location.replace('no/' + location.search + location.hash);
+      } catch (e) {}
+    })();
+  </script>
   <title>Lars Erik Storbukås – CTO at Checkin</title>
   <meta name="description" content="Lars Erik Storbukås is CTO at Checkin in Kristiansand, Norway. His CV: technology and product strategy for a Nordic SaaS platform, five years building national infrastructure at Skatteetaten, talks, projects, education and contact details.">
   <meta name="viewport" content="width=device-width, initial-scale=1">
